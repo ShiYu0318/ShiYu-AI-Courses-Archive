@@ -20,8 +20,8 @@
 | 9 | <ul><li>2026/04/01</li><li>2026/04/22</li><li>2026/05/13</li></ul> | CYSHIRC（嘉義高中資訊研究社）下學期社團課程 | AI 系列社課：<ul><li>I. AI/ML 初探與 MNIST 實作</li><li>II. Diffusion 圖像生成原理與應用</li><li>III. RL 遊戲設計與模型訓練</li></ul> | 6 | 20+ | <ul><li>[📘](./MNIST_Tutorial.ipynb)</li><li>[📝](./MNIST_Exercise.ipynb)</li></ul> |
 | 10 | 2026/05/21 | GDG on Campus @NCU（國立中央大學 Google 學生開發者社群）社群課程 | GenAI 實戰 - LLM x RAG 應用開發 | 2.5 | 15+ | <ul><li>[📘](./LLM_RAG_Tutorial.ipynb)</li><li>[📝](./LLM_RAG_Exercise.ipynb)</li><li>[🎬](https://youtu.be/IMVLUpGYMjA)</li></ul> |
 | 11 | 2026/11/27 | 國立中央大學資訊工程學系 - 資訊工程概論 | Evaluation & Experiment Records: Benchmarks & LLM-as-Judge & Cost vs. Latency | 1.5 | 30+ | <ul><li>[📘](./LLM_Evaluation_Tutorial.ipynb)</li><li>[📝](./LLM_Evaluation_Exercise.ipynb)</li></ul> |
-| 12 | 2026/12/03 | GDG on Campus @NCU（國立中央大學 Google 學生開發者社群）社群課程 | Deep Reinforcement Learning from Fundamentals to Frontiers：深度強化學習從基礎理論到前沿研究與遊戲訓練實作 | 3.5 | 15 | <ul><li>[🤖](./DRL_Atari.ipynb)</li></ul> |
-| | | | **Total** | **48** | **525+** |
+| 12 | 2026/12/03 | GDG on Campus @NCU（國立中央大學 Google 學生開發者社群）社群課程 | Deep Reinforcement Learning from Fundamentals to Frontiers：深度強化學習從基礎理論到前沿研究與遊戲訓練實作 | 3.5 | 15+ | <ul><li>[🤖](./DRL_Atari.ipynb)</li></ul> |
+| | | | **Total** | **48.5** | **540+** |
 
 ## 待釋出內容 & 未來課程主題規劃
 
